@@ -3,7 +3,7 @@
 // Usage: PILOTERR_API_KEY=your-key php search.php
 
 $params = http_build_query([
-    'query' => 'https://ovoko.pl/szukaj?q=Porsche+Macan+uszczelka+klapy+bagaznika&exact=1',
+    'query' => 'https://rrr.lt/en/search?q=17427526824',
 ]);
 
 $ch = curl_init('https://api.piloterr.com/v2/ovoko/search?' . $params);

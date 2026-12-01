@@ -15,7 +15,7 @@ import (
 
 func main() {
 	params := url.Values{}
-	params.Set("query", "https://ovoko.pl/szukaj?q=Porsche+Macan+uszczelka+klapy+bagaznika&exact=1")
+	params.Set("query", "https://rrr.lt/en/search?q=17427526824")
 
 	req, _ := http.NewRequest("GET", "https://api.piloterr.com/v2/ovoko/search?"+params.Encode(), nil)
 	req.Header.Set("x-api-key", os.Getenv("PILOTERR_API_KEY"))

@@ -5,7 +5,7 @@ require "net/http"
 require "uri"
 
 uri = URI("https://api.piloterr.com/v2/ovoko/search")
-uri.query = URI.encode_www_form('query' => 'https://ovoko.pl/szukaj?q=Porsche+Macan+uszczelka+klapy+bagaznika&exact=1')
+uri.query = URI.encode_www_form('query' => 'https://rrr.lt/en/search?q=17427526824')
 
 request = Net::HTTP::Get.new(uri)
 request["x-api-key"] = ENV.fetch("PILOTERR_API_KEY")

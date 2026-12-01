@@ -10,7 +10,7 @@ using var http = new HttpClient { Timeout = TimeSpan.FromSeconds(120) };
 http.DefaultRequestHeaders.Add("x-api-key", apiKey);
 
 var query =
-    "query=" + Uri.EscapeDataString("https://ovoko.pl/szukaj?q=Porsche+Macan+uszczelka+klapy+bagaznika&exact=1");
+    "query=" + Uri.EscapeDataString("https://rrr.lt/en/search?q=17427526824");
 
 var response = await http.GetAsync("https://api.piloterr.com/v2/ovoko/search?" + query);
 var body = await response.Content.ReadAsStringAsync();
