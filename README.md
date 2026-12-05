@@ -328,7 +328,7 @@ Example response from the API reference, abridged — real values depend on the 
 | `seller.istopseller` | boolean |  |
 | `seller.isvatenabled` | boolean |  |
 | `seller.workinghours[]` | object[] |  |
-| `seller.currentholidays` | object |  |
+| `seller.currentholidays` | null |  |
 
 ## Ovoko Search API
 
